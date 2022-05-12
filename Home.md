@@ -3,21 +3,18 @@
 ## How to use
 
 ### First time users: Clone the repo and start the demo project
-The repository contains a small demo project with a single room and some objects that will react on mouse_over with various outlines.
-There are some key bindings to alter the outline, let objects rotate, so you can see the surfaces correctly measure the real bbox of the outlined sprite, even when rotating.
-
-The demo room will print the available key bindings on the screen, so just start it up and experiment!
+The repository contains a small demo project with a single room and some objects that show animated flags with different settings for speed, intensity and wave height.
+Go to the room editor and double click some of the flags, so you can see, which runtime values are applied for the shown effects.
 
 ### Get the package
-In the _Releases_ section of the repository you can find a history of releases of this shader drawer.
+In the _Releases_ section of the repository you can find a history of releases of this object.
 The packge contains only the necessary files to be imported in your project.
-When importing, a `outline-shader-drawer` group is created in the root of your project. Move it to a location that fits your project best.
+When importing, a `animated-flag` group is created in the root of your project. Move it to a location that fits your project best.
 
 __Contained Files in the package__
 | File | Description |
 |-|-|
-|`outline_drawer` (Script) | This is the class that will activate the shader. |
-|`OutlineObject` (Object)  | This is a basic implementation of the outline_drawer.<br>The object holds some instance variables and can be used as a base object in your project.<br>All children of this will be able to draw themselves outlined. |
-|`shd_outline` (Shader) | This is the shader code that performs the outlining.|
+|`AnimatedFlag` (Object) | This is the vertex-animated object.<br>Clone it or create childs for the various flags in your game. |
+|`sprDefaultChuckFlag` (Sprite)  | This is just the demo sprite attached to the default object.<br>Delete it as soon as you have your own sprites in place. |
 
-More Details here: \[ [[OutlineObject]] \] \[ [[outline_drawer]] \]
+More Details here: \[ [[AnimatedFlag]] \] 
