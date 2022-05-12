@@ -1,3 +1,14 @@
+## Changing the sprite at runtime
+Attention! Do **not** simply set the `sprite_index` to another value at runtime!
+There are some calculations involved, when the sprite shall change, therefore a function exists in the object:
+
+```GML
+assign_sprite = function(new_sprite_index, new_image_index = 0)
+```
+
+Just this function instead of a direct assignment to `sprite_index` and you're fine!
+
+
 ## Instance Variables
 The `AnimatedFlag` object offers a group of instance variables that define the running animation of the flag.
 
