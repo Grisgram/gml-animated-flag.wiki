@@ -6,7 +6,11 @@ There are some calculations involved, when the sprite shall change, therefore a 
 assign_sprite = function(new_sprite_index, new_image_index = 0)
 ```
 
-Just this function instead of a direct assignment to `sprite_index` and you're fine!
+Just call this function instead of a direct assignment to `sprite_index` and you're fine!
+
+```GML
+myFlagObject.assign_sprite(newsprite);
+```
 
 
 ## Instance Variables
